@@ -1,0 +1,13 @@
+# Lines are "<minutes> <optional label>".
+# Blank lines are ignored.
+# repeat(N){ ... } expands the block N times, and can be nested.
+
+5 Warm Up
+
+repeat(4){
+25 Focus
+5 Short Break
+}
+
+25 Focus
+15 Long Break

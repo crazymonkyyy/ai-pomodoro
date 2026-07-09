@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Pomodoro
+Comment=Pomodoro timer with programmable queue
+Exec=/home/monkyyy/bin/pomodoro
+Terminal=false
+Type=Application
+Categories=Utility;Clock;
+Keywords=pomodoro;timer;focus;
